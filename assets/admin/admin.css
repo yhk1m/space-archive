@@ -74,6 +74,10 @@
 .a-raw a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--ink-3); }
 .a-raw a:hover { color: var(--accent); }
 .a-raw small { color: var(--ink-3); font-family: var(--mono); font-size: 11px; }
+.a-src [data-bgnl-family] { font-family: var(--ko); }
+/* 목록은 버튼이 아닌 출처 글줄 왼쪽 끝에 맞춰 패널 밖으로 나가지 않게 */
+.a-src p:has(> [data-bgnl-family]) { position: relative; }
+.a-src .bgnl-fam { position: static; }
 .a-src p { font-size: 12px; color: var(--ink-2); margin: 0 0 8px; overflow-wrap: anywhere; line-height: 1.6; }
 
 /* 지도 */
