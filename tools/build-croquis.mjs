@@ -103,6 +103,7 @@ ${seedCss}
       <button class="btn ghost" id="skGeo">GeoJSON 저장</button>
     </div>
     <p class="cq-foot">SpaceArchive 크로키 · 지도 자료와 출처는 <a href="https://yhk1m.github.io/space-archive/">yhk1m.github.io/space-archive</a></p>
+    <div data-bgnl-family></div>
   </section>
   <figure class="cq-stage sk-fig"><svg id="skSvg" data-tool="pen" aria-label="크로키 지도"></svg>
     <figcaption>휠 = 확대 · Space 를 누른 채 끌기 = 이동 · Ctrl+Z 되돌리기 <button class="sk-fit" id="skFit">화면 맞춤</button></figcaption></figure>
@@ -123,6 +124,7 @@ ${lonExtent}
 /* ── 크로키 (assets/sketch/sketch.js) ── */
 ${sketch}
 </script>
+<script src="https://bgnl.kr/family.js" defer></script>
 </body>
 </html>
 `;
